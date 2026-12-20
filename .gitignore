@@ -1,5 +1,5 @@
 
-# Environment variables and secrets
+# Environment variables
 .env
 .env.*
 !.env.example
@@ -14,22 +14,18 @@ venv/
 .pytest_cache/
 .mypy_cache/
 
-# Uploaded resumes and databases
-**/uploads/
+# Uploaded files and databases
+backend/uploads/
+backend/app/uploads/
 *.db
 *.sqlite
 *.sqlite3
-*.pdf
 
 # Node
 node_modules/
 dist/
-build/
 
 # IDE and OS
 .vscode/
 .DS_Store
 Thumbs.db
-
-# Ignore problematic special directory
-/frontend-app/src/.gitignore
